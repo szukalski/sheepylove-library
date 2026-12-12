@@ -1,13 +1,17 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20251024)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(symbol "FTR-B_DUAL_4.5V"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at 0 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16,6 +20,8 @@
 		)
 		(property "Value" "FTR-B_DUAL_4.5V"
 			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24,40 +30,48 @@
 		)
 		(property "Footprint" "Relays:RELAY-TH_FUJITSU_FTR-B_DUAL"
 			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at -2.286 0.127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "FTR-B_DUAL_4.5V_0_1"
@@ -72,6 +86,18 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -8.89 5.334) (xy -7.874 5.334)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -8.89 4.064)
 				(end -7.874 -3.81)
@@ -83,32 +109,9 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start -6.35 2.54)
-				(end -3.81 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 			(polyline
 				(pts
 					(xy -8.89 -4.826) (xy -7.874 -4.826)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -8.89 5.334) (xy -7.874 5.334)
 				)
 				(stroke
 					(width 0)
@@ -132,18 +135,6 @@
 			)
 			(polyline
 				(pts
-					(xy -6.604 -4.826) (xy -5.588 -4.826)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy -6.604 5.334) (xy -5.588 5.334)
 				)
 				(stroke
@@ -156,7 +147,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.096 5.842) (xy -6.096 4.826)
+					(xy -6.604 -4.826) (xy -5.588 -4.826)
 				)
 				(stroke
 					(width 0)
@@ -166,9 +157,20 @@
 					(type none)
 				)
 			)
+			(rectangle
+				(start -6.35 2.54)
+				(end -3.81 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy -5.08 -7.62) (xy -5.08 -2.54)
+					(xy -6.096 5.842) (xy -6.096 4.826)
 				)
 				(stroke
 					(width 0)
@@ -192,31 +194,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -7.62) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -2.54) (xy -2.794 -3.048)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -2.54) (xy -2.286 -3.048)
+					(xy -5.08 -7.62) (xy -5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -264,7 +242,55 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -7.62) (xy 2.54 -2.54)
+					(xy -2.54 2.54) (xy 2.54 2.54) (xy 7.62 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.794 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.286 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy 2.54 -2.54) (xy 7.62 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -7.62) (xy -2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -288,7 +314,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -7.62) (xy 7.62 -2.54)
+					(xy 2.54 -7.62) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -300,19 +326,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -2.54) (xy 7.366 -3.048)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 -2.54) (xy 7.874 -3.048)
+					(xy 7.62 2.794) (xy 7.62 7.874)
 				)
 				(stroke
 					(width 0)
@@ -348,7 +362,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 2.794) (xy 7.62 7.874)
+					(xy 7.62 -2.54) (xy 7.366 -3.048)
 				)
 				(stroke
 					(width 0)
@@ -360,7 +374,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -2.54) (xy 2.54 -2.54) (xy 7.62 -1.27)
+					(xy 7.62 -2.54) (xy 7.874 -3.048)
 				)
 				(stroke
 					(width 0)
@@ -372,7 +386,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 2.54) (xy 2.54 2.54) (xy 7.62 1.27)
+					(xy 7.62 -7.62) (xy 7.62 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -527,13 +541,18 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "SMD_FTR-B3GA4.5Z-B10"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at 0 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -542,6 +561,8 @@
 		)
 		(property "Value" "FTR-B3GA4.5Z-B10"
 			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -550,40 +571,48 @@
 		)
 		(property "Footprint" "x_JLC_Relays:RELAY-SMD_FTR-B3GA4.5Z-B10"
 			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at -2.286 0.127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "LCSC" ""
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "SMD_FTR-B3GA4.5Z-B10_0_1"
@@ -598,6 +627,18 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -8.89 5.334) (xy -7.874 5.334)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -8.89 4.064)
 				(end -7.874 -3.81)
@@ -609,32 +650,9 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start -6.35 2.54)
-				(end -3.81 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 			(polyline
 				(pts
 					(xy -8.89 -4.826) (xy -7.874 -4.826)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -8.89 5.334) (xy -7.874 5.334)
 				)
 				(stroke
 					(width 0)
@@ -658,18 +676,6 @@
 			)
 			(polyline
 				(pts
-					(xy -6.604 -4.826) (xy -5.588 -4.826)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy -6.604 5.334) (xy -5.588 5.334)
 				)
 				(stroke
@@ -682,7 +688,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.096 5.842) (xy -6.096 4.826)
+					(xy -6.604 -4.826) (xy -5.588 -4.826)
 				)
 				(stroke
 					(width 0)
@@ -692,9 +698,20 @@
 					(type none)
 				)
 			)
+			(rectangle
+				(start -6.35 2.54)
+				(end -3.81 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy -5.08 -7.62) (xy -5.08 -2.54)
+					(xy -6.096 5.842) (xy -6.096 4.826)
 				)
 				(stroke
 					(width 0)
@@ -718,31 +735,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -7.62) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -2.54) (xy -2.794 -3.048)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -2.54) (xy -2.286 -3.048)
+					(xy -5.08 -7.62) (xy -5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -790,7 +783,55 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -7.62) (xy 2.54 -2.54)
+					(xy -2.54 2.54) (xy 2.54 2.54) (xy 7.62 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.794 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.286 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy 2.54 -2.54) (xy 7.62 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -7.62) (xy -2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -814,7 +855,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -7.62) (xy 7.62 -2.54)
+					(xy 2.54 -7.62) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -826,19 +867,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 -2.54) (xy 7.366 -3.048)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 -2.54) (xy 7.874 -3.048)
+					(xy 7.62 2.794) (xy 7.62 7.874)
 				)
 				(stroke
 					(width 0)
@@ -874,7 +903,7 @@
 			)
 			(polyline
 				(pts
-					(xy 7.62 2.794) (xy 7.62 7.874)
+					(xy 7.62 -2.54) (xy 7.366 -3.048)
 				)
 				(stroke
 					(width 0)
@@ -886,7 +915,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -2.54) (xy 2.54 -2.54) (xy 7.62 -1.27)
+					(xy 7.62 -2.54) (xy 7.874 -3.048)
 				)
 				(stroke
 					(width 0)
@@ -898,7 +927,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 2.54) (xy 2.54 2.54) (xy 7.62 1.27)
+					(xy 7.62 -7.62) (xy 7.62 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1053,5 +1082,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )
