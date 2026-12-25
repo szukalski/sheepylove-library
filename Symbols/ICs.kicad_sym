@@ -5465,7 +5465,7 @@
 			)
 		)
 		(property "Description" "Echo processor, 16-pin DIP/SO"
-			(at 0 0 0)
+			(at 0.254 -13.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5633,53 +5633,17 @@
 					)
 				)
 			)
-			(pin input line
-				(at 10.16 8.89 180)
-				(length 2.54)
-				(name "LPF1-IN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at 10.16 6.35 180)
+				(at 10.16 -8.89 180)
 				(length 2.54)
-				(name "LPF1-OUT"
+				(name "OP1-OUT"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 10.16 3.81 180)
-				(length 2.54)
-				(name "LPF2-OUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5688,16 +5652,34 @@
 				)
 			)
 			(pin input line
-				(at 10.16 1.27 180)
+				(at 10.16 -6.35 180)
 				(length 2.54)
-				(name "LPF2-IN"
+				(name "OP1-IN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "13"
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -3.81 180)
+				(length 2.54)
+				(name "OP2-IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5724,34 +5706,16 @@
 				)
 			)
 			(pin input line
-				(at 10.16 -3.81 180)
+				(at 10.16 1.27 180)
 				(length 2.54)
-				(name "OP2-IN"
+				(name "LPF2-IN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 10.16 -6.35 180)
-				(length 2.54)
-				(name "OP1-IN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5760,16 +5724,52 @@
 				)
 			)
 			(pin output line
-				(at 10.16 -8.89 180)
+				(at 10.16 3.81 180)
 				(length 2.54)
-				(name "OP1-OUT"
+				(name "LPF2-OUT"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "9"
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 6.35 180)
+				(length 2.54)
+				(name "LPF1-OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 8.89 180)
+				(length 2.54)
+				(name "LPF1-IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
